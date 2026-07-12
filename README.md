@@ -71,6 +71,14 @@
 
 ---
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Edisonmedina69&theme=darkhub&no-frame=true&column=7&margin-w=15&row=1" alt="GitHub Trophies" />
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">

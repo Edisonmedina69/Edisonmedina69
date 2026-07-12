@@ -74,8 +74,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Edisonmedina69&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edisonmedina69&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Edisonmedina69&show_icons=true&theme=dark&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Edisonmedina69&layout=compact&theme=dark&hide_border=true&langs_count=6" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Edisonmedina69&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
